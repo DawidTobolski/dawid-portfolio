@@ -8,18 +8,18 @@
   "h_index_since_2016": null,
   "i10_index_all": 17,
   "i10_index_since_2016": null,
-  "last_updated": "29.12.2026",
+  "last_updated": "30.12.2026",
   "raw": {
     "search_metadata": {
-      "id": "6b339444d23ff831f37fcc36",
+      "id": "6b34e1dc91b263ac8cf47866",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/cxqcEsBbGCPCwSE8NDRZzHE2BsNAjKMp7c81jiBckZc/6b339444d23ff831f37fcc36.json",
-      "markdown_endpoint": "https://serpapi.com/searches/cxqcEsBbGCPCwSE8NDRZzHE2BsNAjKMp7c81jiBckZc/6b339444d23ff831f37fcc36.md",
-      "created_at": "2026-12-29 11:06:44 UTC",
-      "processed_at": "2026-12-29 11:06:44 UTC",
+      "json_endpoint": "https://serpapi.com/searches/f1MoYPiCB4tLGKcG-9_NKNKx8d_vTR4NXWASu2B4jI4/6b34e1dc91b263ac8cf47866.json",
+      "markdown_endpoint": "https://serpapi.com/searches/f1MoYPiCB4tLGKcG-9_NKNKx8d_vTR4NXWASu2B4jI4/6b34e1dc91b263ac8cf47866.md",
+      "created_at": "2026-12-30 10:50:04 UTC",
+      "processed_at": "2026-12-30 10:50:04 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=Rj58qXIAAAAJ&hl=en",
-      "raw_html_file": "https://serpapi.com/searches/cxqcEsBbGCPCwSE8NDRZzHE2BsNAjKMp7c81jiBckZc/6b339444d23ff831f37fcc36.html",
-      "total_time_taken": 3.17
+      "raw_html_file": "https://serpapi.com/searches/f1MoYPiCB4tLGKcG-9_NKNKx8d_vTR4NXWASu2B4jI4/6b34e1dc91b263ac8cf47866.html",
+      "total_time_taken": 1.45
     },
     "search_parameters": {
       "engine": "google_scholar_author",
