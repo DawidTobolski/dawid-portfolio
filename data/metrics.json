@@ -2,24 +2,24 @@
   "source": "Google Scholar (via SerpApi)",
   "author_id": "Rj58qXIAAAAJ",
   "profile_url": "https://scholar.google.com/citations?hl=en&user=Rj58qXIAAAAJ",
-  "citations_all": 449,
+  "citations_all": 450,
   "citations_since_2016": null,
   "h_index_all": 13,
   "h_index_since_2016": null,
   "i10_index_all": 17,
   "i10_index_since_2016": null,
-  "last_updated": "31.12.2026",
+  "last_updated": "01.01.2027",
   "raw": {
     "search_metadata": {
-      "id": "6b36368b9f4a374bdaa686d2",
+      "id": "6b3789e4cf83f9eb9c235e0b",
       "status": "Success",
-      "json_endpoint": "https://serpapi.com/searches/x5nPvk2NbwQD2ekOzYpTZ2pddoc0khqAjU5B4H9fKdM/6b36368b9f4a374bdaa686d2.json",
-      "markdown_endpoint": "https://serpapi.com/searches/x5nPvk2NbwQD2ekOzYpTZ2pddoc0khqAjU5B4H9fKdM/6b36368b9f4a374bdaa686d2.md",
-      "created_at": "2026-12-31 11:03:39 UTC",
-      "processed_at": "2026-12-31 11:03:39 UTC",
+      "json_endpoint": "https://serpapi.com/searches/yZi0tT3x9BAsM6Vwrk05WtMIcdBGV-8gSW0ZtRO_LUA/6b3789e4cf83f9eb9c235e0b.json",
+      "markdown_endpoint": "https://serpapi.com/searches/yZi0tT3x9BAsM6Vwrk05WtMIcdBGV-8gSW0ZtRO_LUA/6b3789e4cf83f9eb9c235e0b.md",
+      "created_at": "2027-01-01 11:11:32 UTC",
+      "processed_at": "2027-01-01 11:11:32 UTC",
       "google_scholar_author_url": "https://scholar.google.com/citations?user=Rj58qXIAAAAJ&hl=en",
-      "raw_html_file": "https://serpapi.com/searches/x5nPvk2NbwQD2ekOzYpTZ2pddoc0khqAjU5B4H9fKdM/6b36368b9f4a374bdaa686d2.html",
-      "total_time_taken": 1.63
+      "raw_html_file": "https://serpapi.com/searches/yZi0tT3x9BAsM6Vwrk05WtMIcdBGV-8gSW0ZtRO_LUA/6b3789e4cf83f9eb9c235e0b.html",
+      "total_time_taken": 2.68
     },
     "search_parameters": {
       "engine": "google_scholar_author",
