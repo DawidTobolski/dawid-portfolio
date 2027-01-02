@@ -1,17 +1,17 @@
 {
   "computed_from": "/home/runner/work/dawid-portfolio/dawid-portfolio/data/publications.csv",
-  "generated_on": "01.01.2027",
+  "generated_on": "02.01.2027",
   "totals": {
-    "mnicsw_points": 6702,
+    "mnicsw_points": 6712,
     "sum_impact_factor": 166.218,
-    "records_total": 127,
+    "records_total": 129,
     "publications_list_a": 54,
-    "publications_list_b": 26,
+    "publications_list_b": 28,
     "book_chapters": 1,
     "conference_contributions_total": 47,
     "conference_oral_presentations": 9,
-    "conference_posters": 20,
-    "conference_type_unspecified": 18
+    "conference_posters": 22,
+    "conference_type_unspecified": 16
   },
   "scholar_metrics": {
     "citations_all": 450,
@@ -21,7 +21,8 @@
     "profile_url": "https://scholar.google.com/citations?hl=en&user=Rj58qXIAAAAJ"
   },
   "year_counts": {
-    "2026": 31,
+    "2027": 1,
+    "2026": 32,
     "2025": 27,
     "2024": 23,
     "2023": 8,
